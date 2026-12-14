@@ -1,0 +1,253 @@
+
+body{
+    background-color: #000000;
+}
+main{
+    background-color: #7e7cf8;
+    margin: auto;
+    width: 90%;
+    padding: 2%;
+}
+
+/*** HEADER ***/
+header{
+background-color: #d4a55e;
+    text-align: center;
+    border: 2px solid black;
+
+}
+a{
+    text-decoration: none;
+}
+nav {
+  background-color: rgb(0, 174, 255);
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+  width: 30%;
+  height: 52%;
+  border: 3px solid black;
+}
+
+/*** Bloc ***/
+#bloc{
+    background-color: #760499;
+    text-align: center;
+    height: 150px;
+}
+#bloc p{
+    margin: auto;
+    width: 60%;
+    text-align: center;
+    
+}
+/*** Équipement ***/
+#equipement{
+    background-color: #28e78e;
+    text-align: center;
+}
+#img-equipement{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+}
+#img-equipement img{
+    width: 300px;
+}
+.galerie{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.zoom{
+    width: 250px;
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.zoom:hover {
+    transform: scale(1.15); 
+}
+figcaption{
+    margin-top: 30px;
+}
+/*** Prises  ***/
+#prises{
+    /* background-color: rgb(96, 145, 5); */
+    display: grid;
+    flex-direction: column;
+    text-align: center;
+}
+#prises img{
+    width: 400px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-color: dodgerblue;
+  padding: 10px;
+  
+}
+.container div {
+  background-color: #999999;
+  border: 1px solid black;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+}
+
+iframe{
+    margin: auto;
+}
+/* tableau */
+#difficultes{
+    text-align: center;
+}
+table{
+    background-color:  rgb(55, 150, 187);
+    width: 50%;
+    border-collapse: collapse;
+    margin: auto;
+    border: 2px solid rgb(0, 0, 0);
+
+}
+caption{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+th{
+    background-color: rgb(0, 14, 94);
+    color: rgb(208, 187, 27);
+    text-align: left;
+   
+
+}
+td{
+    padding: 10px;
+    text-align: left;
+    border-collapse: collapse;
+
+}
+.periode{
+    background-color: #fff;
+    text-align: center;
+    color: rgb(39, 100, 21);
+    font-weight: bold;
+        border: 1px solid rgb(214, 197, 169);
+
+}
+
+/* form */
+#titre-form{
+    text-align: center;
+}
+.form-reserv{
+    background-color: #fff;
+    width: 40%;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 4px 4px 4px grey;
+    margin: auto;
+    border: 2px solid rgb(208, 187, 27);
+}
+.champ{
+    margin-bottom: 15px;
+}
+label{
+    display: block;
+    font-weight: bold;
+}
+input{
+    width: 100%;
+    padding: 10px;
+}
+select{
+    width: 95%;
+    padding: 10px;
+}
+input:focus,select:focus{
+    outline: none;
+    border: 2px solid red;
+    border-radius: 4px;
+}
+select option:hover{
+    background-color: #0062ff;
+}
+button{
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(0, 14, 94);
+    color: rgb(208, 187, 27);
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+
+/*** Footer ***/
+footer{
+background-color: #d4a55e;
+    margin-top: 50px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    border: 2px solid black;
+}
+#list{
+    border-color: #28e78e;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+
+
+
+
+
+/* commun */
+p{
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+h1{
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+h2{
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+h3{
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+h4{
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+figcaption{
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
